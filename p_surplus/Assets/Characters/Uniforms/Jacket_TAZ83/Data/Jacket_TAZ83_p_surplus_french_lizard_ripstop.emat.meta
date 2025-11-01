@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{916FFD7DD12C089D}Assets/Characters/Uniforms/Jacket_TAZ83/Data/Jacket_TAZ83_p_surplus_french_lizard_ripstop.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

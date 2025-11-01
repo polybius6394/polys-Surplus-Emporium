@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A8DA41B2B4735075}Assets/Characters/Uniforms/Pants_BDU_M81/Data/Pants_BDU_p_surplus_tucked_m98_ripstop.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

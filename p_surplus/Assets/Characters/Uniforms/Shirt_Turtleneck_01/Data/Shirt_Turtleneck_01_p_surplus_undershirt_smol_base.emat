@@ -1,0 +1,6 @@
+MatPBRBasic {
+ BlendMode AlphaBlend
+ BCRMap "{CF5FE2A53886A918}Assets/Characters/Uniforms/Shirt_Turtleneck_01/Data/Shirt_Turtleneck_01_Grey_BCR.edds"
+ OpacityMap "{7F2E18CACBB115A9}Assets/Characters/Uniforms/Shirt_Turtleneck_01/Data/Shirt_Turtleneck_01_smol_A.edds"
+ NMOMap "{E18A32A20EFF22A2}Assets/Characters/Uniforms/Shirt_Turtleneck_01/Data/Shirt_Turtleneck_01_NMO.edds"
+}

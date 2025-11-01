@@ -1,0 +1,28 @@
+GameEntity : "{4317F59B80DEC731}Prefabs/Characters/Uniforms/Jacket_US_BDU/Jacket_US_BDU_p_surplus_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{66C2EC960BE52DDA}" {
+     SourceMaterial "Jacket_BDU_M81_item"
+     AssignedMaterial "{ECB04B4767747D90}Assets/Characters/Uniforms/Jacket_BDU_M81/Data/Jacket_BDU_p_surplus_item_tigerstripe_ripstop.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "BDU Blouse - Tigerstripe"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{0E52C6F2BF205915}Assets/Characters/Uniforms/Jacket_BDU_M81/Data/Jacket_BDU_p_surplus_tigerstripe_ripstop.emat"
+   }
+   ItemMaterialsOverride {
+    "{ECB04B4767747D90}Assets/Characters/Uniforms/Jacket_BDU_M81/Data/Jacket_BDU_p_surplus_item_tigerstripe_ripstop.emat"
+   }
+  }
+ }
+}

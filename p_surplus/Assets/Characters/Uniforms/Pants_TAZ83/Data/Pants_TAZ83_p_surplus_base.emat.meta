@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DD3740308B699370}Assets/Characters/Uniforms/Pants_TAZ83/Data/Pants_TAZ83_p_surplus_base.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

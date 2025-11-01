@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{99F767E8FCA12711}Assets/Characters/HeadGear/Hat_M70/Data/Hat_M70_01_p_surplus_dpm_68_ripstop.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

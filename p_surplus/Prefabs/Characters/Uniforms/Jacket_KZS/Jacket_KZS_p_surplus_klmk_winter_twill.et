@@ -1,0 +1,28 @@
+GameEntity : "{1FF16352C22DB1F3}Prefabs/Characters/Uniforms/Jacket_KZS/Jacket_KZS_p_surplus_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{66C2EC9131B4BEF5}" {
+     SourceMaterial "Jacket_KZS"
+     AssignedMaterial "{314A2FBA5186EA76}Assets/Characters/Uniforms/Jacket_KZS/Data/Jacket_KZS_p_surplus_item_klmk_winter_twill.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "Two-Piece Winter Oversuit Blouse - KLMK Winter"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{6F389BB2383EC344}Assets/Characters/Uniforms/Jacket_KZS/Data/Jacket_KZS_p_surplus_standalone_klmk_winter_twill.emat"
+   }
+   ItemMaterialsOverride {
+    "{314A2FBA5186EA76}Assets/Characters/Uniforms/Jacket_KZS/Data/Jacket_KZS_p_surplus_item_klmk_winter_twill.emat"
+   }
+  }
+ }
+}

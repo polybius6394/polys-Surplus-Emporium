@@ -1,0 +1,13 @@
+GameEntity : "{D19C474FA0F42CC3}Prefabs/Characters/Handwear/Gloves_Pilot_US_01/Gloves_Pilot_US_01_base.et" {
+ ID "5DF2774398EBD275"
+ components {
+  InventoryItemComponent "{5E38A40D482770CE}" {
+   Attributes SCR_ItemAttributeCollection "{5E38A40D4BC49A36}" {
+    CustomAttributes {
+     PreviewRenderAttributes "{5E38A40D687C3A31}" {
+     }
+    }
+   }
+  }
+ }
+}

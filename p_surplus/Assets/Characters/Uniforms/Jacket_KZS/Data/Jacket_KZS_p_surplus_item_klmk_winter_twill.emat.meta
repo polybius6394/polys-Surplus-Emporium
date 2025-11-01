@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{314A2FBA5186EA76}Assets/Characters/Uniforms/Jacket_KZS/Data/Jacket_KZS_p_surplus_item_klmk_winter_twill.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

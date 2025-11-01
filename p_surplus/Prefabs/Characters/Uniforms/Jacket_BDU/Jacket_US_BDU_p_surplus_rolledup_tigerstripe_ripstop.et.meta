@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1C8D261D6E032EAD}Prefabs/Characters/Uniforms/Jacket_US_BDU/Jacket_US_BDU_p_surplus_rolledup_tigerstripe_ripstop.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

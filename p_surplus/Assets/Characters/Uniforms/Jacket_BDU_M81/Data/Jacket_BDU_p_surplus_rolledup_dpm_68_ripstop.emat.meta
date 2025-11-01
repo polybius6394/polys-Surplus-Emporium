@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BB0965E2CE83D45C}Assets/Characters/Uniforms/Jacket_BDU_M81/Data/Jacket_BDU_p_surplus_rolledup_dpm_68_ripstop.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

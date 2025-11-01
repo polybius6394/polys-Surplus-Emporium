@@ -1,0 +1,28 @@
+GameEntity : "{BA0579B0AEE1AA6D}Prefabs/Characters/Handwear/Gloves_Pilot_US_01/Gloves_Pilot_US_01_p_surplus_base.et" {
+ ID "5DF2774398EBD275"
+ components {
+  InventoryItemComponent "{5E38A40D482770CE}" {
+   Attributes SCR_ItemAttributeCollection "{5E38A40D4BC49A36}" {
+    ItemDisplayName UIInfo "{5E38A40D4C298215}" {
+     Name "Nomex Gloves (Coyote)"
+    }
+   }
+  }
+  MeshObject "{5DF2774268A6E46B}" {
+   Materials {
+    MaterialAssignClass "{66C22D2D33A79FFB}" {
+     SourceMaterial "Pilot_Gloves"
+     AssignedMaterial "{D07AAB3C83B6A8A3}Assets/Characters/Handwear/Gloves_Pilot_US_01/Data/Gloves_Pilot_US_01_p_surplus_coyote.emat"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5DF2774268A6E4AA}" {
+   WornMaterialsOverride {
+    "{D07AAB3C83B6A8A3}Assets/Characters/Handwear/Gloves_Pilot_US_01/Data/Gloves_Pilot_US_01_p_surplus_coyote.emat"
+   }
+   ItemMaterialsOverride {
+    "{D07AAB3C83B6A8A3}Assets/Characters/Handwear/Gloves_Pilot_US_01/Data/Gloves_Pilot_US_01_p_surplus_coyote.emat"
+   }
+  }
+ }
+}

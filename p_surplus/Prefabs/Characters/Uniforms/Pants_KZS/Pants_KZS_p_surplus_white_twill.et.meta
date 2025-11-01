@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6EBBB9C0F196EA0A}Prefabs/Characters/Uniforms/Pants_KZS/Pants_KZS_p_surplus_klmk_winter_twill.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

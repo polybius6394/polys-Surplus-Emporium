@@ -1,0 +1,8 @@
+GameEntity : "{F35797681C868474}Prefabs/Characters/Uniforms/Jacket_TAZ83/Jacket_TAZ83_01_base.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_ItemOutfitFactionComponent "{6196E25145CD83E7}" {
+   Enabled 0
+  }
+ }
+}

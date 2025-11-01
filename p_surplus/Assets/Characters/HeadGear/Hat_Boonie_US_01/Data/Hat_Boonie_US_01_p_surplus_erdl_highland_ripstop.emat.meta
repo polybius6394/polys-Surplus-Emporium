@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5088609E5FF90526}Assets/Characters/HeadGear/Hat_Boonie_US_01/Data/Hat_Boonie_US_01_p_surplus_erdl_highland_ripstop.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

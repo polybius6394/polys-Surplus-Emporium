@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4561B4BC70BC6691}Assets/Characters/Uniforms/Jacket_M70/Data/Jacket_M70_01_p_surplus_base.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

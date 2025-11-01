@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{ED255F7DF9B51D4D}Assets/Characters/Uniforms/Pants_M70/Data/Pants_M70_01_p_surplus_base.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

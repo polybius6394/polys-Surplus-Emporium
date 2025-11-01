@@ -1,0 +1,10 @@
+GameEntity : "{02769EB405B933D0}Prefabs/Characters/Uniforms/Shirt_Turtleneck_01/Shirt_Turtleneck_01_p_surplus_undershirt_smol_base.et" {
+ ID "5104869D194C6243"
+ components {
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{E603E7E66584EF6C}Assets/Characters/Uniforms/Shirt_Turtleneck_01/Data/Shirt_Turtleneck_01_p_surplus_undershirt_smol_grey.emat"
+   }
+  }
+ }
+}

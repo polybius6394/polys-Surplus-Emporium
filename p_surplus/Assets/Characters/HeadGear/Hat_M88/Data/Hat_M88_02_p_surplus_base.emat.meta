@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6605697A03ED668B}Assets/Characters/HeadGear/Hat_M88/Data/Hat_M88_02_p_surplus_base.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

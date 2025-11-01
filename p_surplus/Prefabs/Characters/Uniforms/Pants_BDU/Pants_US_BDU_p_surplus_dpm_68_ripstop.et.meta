@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{60C2F59C462C2A11}Prefabs/Characters/Uniforms/Pants_BDU/Pants_US_BDU_p_surplus_dpm_68_ripstop.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

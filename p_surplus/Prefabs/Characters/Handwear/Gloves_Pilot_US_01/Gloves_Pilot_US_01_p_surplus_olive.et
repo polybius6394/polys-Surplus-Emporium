@@ -1,0 +1,29 @@
+GameEntity : "{BA0579B0AEE1AA6D}Prefabs/Characters/Handwear/Gloves_Pilot_US_01/Gloves_Pilot_US_01_p_surplus_base.et" {
+ ID "5DF2774398EBD275"
+ components {
+  InventoryItemComponent "{5E38A40D482770CE}" {
+   Attributes SCR_ItemAttributeCollection "{5E38A40D4BC49A36}" {
+    ItemDisplayName UIInfo "{5E38A40D4C298215}" {
+     Name "Nomex Gloves (Olive)"
+    }
+   }
+  }
+  MeshObject "{5DF2774268A6E46B}" {
+   Materials {
+    MaterialAssignClass "{66C22D2D03A3D421}" {
+     SourceMaterial "Pilot_Gloves"
+     AssignedMaterial "{FD194C02AF396E03}Assets/Characters/Handwear/Gloves_Pilot_US_01/Data/Gloves_Pilot_US_01_p_surplus_olive.emat"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5DF2774268A6E4AA}" {
+   WornMaterialsOverride {
+    "{FD194C02AF396E03}Assets/Characters/Handwear/Gloves_Pilot_US_01/Data/Gloves_Pilot_US_01_p_surplus_olive.emat"
+   }
+   ItemMaterialsOverride {
+    "{FD194C02AF396E03}Assets/Characters/Handwear/Gloves_Pilot_US_01/Data/Gloves_Pilot_US_01_p_surplus_olive.emat"
+   }
+  }
+ }
+ coords 0.684 0 0
+}

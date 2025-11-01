@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BC2875441C023F86}Assets/Characters/Uniforms/Jacket_KZS/Data/Jacket_KZS_p_surplus_standalone_erbsenmuster_twill.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

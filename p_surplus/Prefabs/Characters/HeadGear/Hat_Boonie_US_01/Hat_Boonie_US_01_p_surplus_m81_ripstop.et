@@ -1,0 +1,28 @@
+GameEntity : "{22DD9A8BBE26A3F3}Prefabs/Characters/HeadGear/Hat_Boonie_US_01/Hat_Boonie_US_01_p_surplus_base.et" {
+ ID "5112706CD4157AC7"
+ components {
+  MeshObject "{5112706CD4157AE0}" {
+   Materials {
+    MaterialAssignClass "{66C2EC9030EDDA46}" {
+     SourceMaterial "Hat_Boonie_US_01"
+     AssignedMaterial "{031A32881E5C4807}Assets/Characters/HeadGear/Hat_Boonie_US_01/Data/Hat_Boonie_US_01_p_surplus_m81_ripstop.emat"
+    }
+   }
+  }
+  SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
+    ItemDisplayName UIInfo "{5244E443130B31B9}" {
+     Name "Boonie Hat - U.S. Woodland"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   WornMaterialsOverride {
+    "{031A32881E5C4807}Assets/Characters/HeadGear/Hat_Boonie_US_01/Data/Hat_Boonie_US_01_p_surplus_m81_ripstop.emat"
+   }
+   ItemMaterialsOverride {
+    "{031A32881E5C4807}Assets/Characters/HeadGear/Hat_Boonie_US_01/Data/Hat_Boonie_US_01_p_surplus_m81_ripstop.emat"
+   }
+  }
+ }
+}

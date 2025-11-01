@@ -1,0 +1,8 @@
+GameEntity : "{F516AD5284661632}Prefabs/Characters/HeadGear/Hat_Patrol_US_01/Hat_Patrol_US_01_base.et" {
+ ID "5112706CD4157AC7"
+ components {
+  SCR_ItemOutfitFactionComponent "{618AD7BA82D0FF27}" {
+   Enabled 0
+  }
+ }
+}

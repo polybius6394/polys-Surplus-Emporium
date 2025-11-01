@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{48D14A98ED30D1F0}Prefabs/Characters/HeadGear/Hat_Boonie_US_01/Hat_Boonie_US_01_p_surplus_m81_ripstop.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

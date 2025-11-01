@@ -1,0 +1,28 @@
+GameEntity : "{BF663B6BCD38C26D}Prefabs/Characters/Uniforms/Jacket_TAZ83/Jacket_TAZ83_01_p_surplus_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{66C2EC91ABEE13D9}" {
+     SourceMaterial "Jacket_TAZ83_Item"
+     AssignedMaterial "{BFAE42388F262F96}Assets/Characters/Uniforms/Jacket_TAZ83/Data/Jacket_TAZ83_p_surplus_Item_french_lizard_ripstop.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "BDU Blouse - French Lizard"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{916FFD7DD12C089D}Assets/Characters/Uniforms/Jacket_TAZ83/Data/Jacket_TAZ83_p_surplus_french_lizard_ripstop.emat"
+   }
+   ItemMaterialsOverride {
+    "{BFAE42388F262F96}Assets/Characters/Uniforms/Jacket_TAZ83/Data/Jacket_TAZ83_p_surplus_Item_french_lizard_ripstop.emat"
+   }
+  }
+ }
+}

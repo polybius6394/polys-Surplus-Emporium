@@ -1,0 +1,22 @@
+GameProject {
+ ID "p_surplus_ff"
+ GUID "66C3028831BCF32E"
+ TITLE "poly's Surplus Emporium - FF Integration"
+ Dependencies {
+  "58D0FB3206B6F859" "CAFEBEEFF0CACC1A" "66BF7E6C2B671234"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

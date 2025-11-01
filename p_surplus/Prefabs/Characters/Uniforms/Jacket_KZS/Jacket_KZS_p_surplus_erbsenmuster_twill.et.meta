@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{441BA90F450AB8B5}Prefabs/Characters/Uniforms/Jacket_KZS/Jacket_KZS_p_surplus_erbsenmuster_twill.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

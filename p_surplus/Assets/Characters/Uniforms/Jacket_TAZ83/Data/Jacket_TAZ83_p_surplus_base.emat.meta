@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{510452C92400A9D8}Assets/Characters/Uniforms/Jacket_TAZ83/Data/Jacket_TAZ83_p_surplus_base.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,28 @@
+GameEntity : "{1BA25DBDD85BE378}Prefabs/Characters/Uniforms/Pants_KZS/Pants_KZS_p_surplus_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Materials {
+    MaterialAssignClass "{66C2EC97B42D6E31}" {
+     SourceMaterial "Pants_KZS_Item"
+     AssignedMaterial "{447F85F75A4F8FE0}Assets/Characters/Uniforms/Pants_KZS/Data/Pants_KZS_p_surplus_Item_white_twill.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "Two-Piece Winter Oversuit Trousers - White"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornMaterialsOverride {
+    "{D25D8EA756B0BD35}Assets/Characters/Uniforms/Pants_KZS/Data/Pants_KSZ_p_surplus_white_twill.emat"
+   }
+   ItemMaterialsOverride {
+    "{447F85F75A4F8FE0}Assets/Characters/Uniforms/Pants_KZS/Data/Pants_KZS_p_surplus_Item_white_twill.emat"
+   }
+  }
+ }
+}

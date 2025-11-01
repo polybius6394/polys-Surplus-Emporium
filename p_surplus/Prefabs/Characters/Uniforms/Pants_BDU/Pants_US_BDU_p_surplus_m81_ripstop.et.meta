@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1EAADC8C81A9CD00}Prefabs/Characters/Uniforms/Pants_BDU/Pants_US_BDU_p_surplus_m81_ripstop.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

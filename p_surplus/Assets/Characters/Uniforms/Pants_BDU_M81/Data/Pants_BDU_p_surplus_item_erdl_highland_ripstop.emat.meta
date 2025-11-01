@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{77BA5DB842112A52}Assets/Characters/Uniforms/Pants_BDU_M81/Data/Pants_BDU_p_surplus_item_erdl_highland_ripstop.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

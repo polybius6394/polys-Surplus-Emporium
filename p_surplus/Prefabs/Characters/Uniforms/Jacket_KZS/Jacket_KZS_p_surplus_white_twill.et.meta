@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CA7FC3D4DC28C2AB}Prefabs/Characters/Uniforms/Jacket_KZS/Jacket_KZS_p_surplus_white_twill.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
